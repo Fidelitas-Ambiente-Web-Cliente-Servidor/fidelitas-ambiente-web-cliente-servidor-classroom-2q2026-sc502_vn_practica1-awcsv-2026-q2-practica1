@@ -1,0 +1,274 @@
+<!Doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UProgra</title>
+
+    <!--Bootstrap CSS-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/index.css" rel="stylesheet">
+
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <!--navbar-expands-lg permite que el contenido se muestre cuando esta expandido-->
+        <div class="container-fluid">
+            <a class="navbar-brand me-auto" href="#">
+                <img src="Recursos/img/logo.png" alt="Logo UProgra">
+            </a>
+
+            
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <!--Navbar contraido-->
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <!--Cuerpo de navbar ya sea contraido o extendido-->
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="cursos.html">Cursos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="profesores.html">Profesores</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="contacto.html">Contacto</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+            <a href="#" class="login-button">Login</a>
+
+            <!--Boton de hamburguesa-->
+            <button class="navbar-toggler pe=0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+        </div>
+    </nav>
+
+    <!--Contenido Global-->
+<main>
+
+<!-- Sobre UProgra -->
+
+<section class="hero_container">
+    <div class="hero_content">
+        <h1>Aprende Programación con UProgra</h1>
+        <p>
+            Convierte tu pasión por la tecnología en una habilidad profesional
+            mediante cursos prácticos impartidos por expertos.
+        </p>
+        <a href="#" class="hero_button">
+            Comenzar Ahora
+        </a>
+    </div>
+</section>
+
+
+
+<section class="about_container">
+    <div class="container">
+        <div class="about_content">
+            <h2>¿Qué es UProgra?</h2>
+
+            <p>
+                UProgra es una plataforma educativa enfocada en la enseñanza
+                de programación y tecnologías modernas. Nuestro objetivo es
+                brindar cursos prácticos impartidos por profesionales para que
+                cualquier persona pueda desarrollar habilidades tecnológicas.
+            </p>
+
+            <div class="about_stats">
+                <div class="stat">
+                    <h3>+5000</h3>
+                    <p>Estudiantes</p>
+                </div>
+
+                <div class="stat">
+                    <h3>+20</h3>
+                    <p>Cursos</p>
+                </div>
+
+                <div class="stat">
+                    <h3>+50</h3>
+                    <p>Profesores</p>
+                </div>
+
+                <div class="stat">
+                    <h3>95%</h3>
+                    <p>Satisfacción</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!--Contenido Cursos destacados-->
+    <div class="card_container">
+        <div class="container">
+            <h3 class="title-cards">Cursos Destacados</h3>
+        </div>
+        <div class="card">
+            <img src="Recursos/img/htmlimage.png">
+            <div class="content">
+                <h3>Curso HTML</h3>
+                <p>Este es un curso avanzado de HTML donde aprenderas lo mejor del mundo de la programacion web</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Recursos/img/cssimage.png">
+            <div class="content">
+                <h3>Curso CSS</h3>
+                <p>Este es un curso avanzado de CSS donde aprenderas lo mejor del mundo de la programacion web</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Recursos/img/pythonimage.png">
+            <div class="content">
+                <h3>Curso PYTHON</h3>
+                <p>Este es un curso avanzado de Python donde aprenderas lo mejor del mundo de la programacion web</p>
+            </div>
+        </div>
+    </div>
+
+    <!--Comentarios de estudiantes-->
+    <div class="comment_container">
+        <div class="container">
+            <h3 class="title-cards">Testimonios de Estudiantes</h3>
+        </div>
+
+        <div class="comment_card">
+            <div class="header">
+                <a href="#">
+                    <img src="Recursos/img/ProfilePics/avatar_1.png" alt="">
+                </a>
+                <ul>
+                    <li>
+                        <h6><strong>Sergio Cabezas</strong></h6>
+                    </li>
+                    <li>
+                        <p>San Pedro</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="description">
+                <p>
+                    Antes de ingresar a UProgra tenía conocimientos muy básicos de programación. 
+                    Gracias a los cursos y al acompañamiento de los profesores, 
+                    pude desarrollar mis primeros proyectos web y ganar mucha más confianza en mis habilidades. 
+                    Lo recomiendo totalmente para quienes desean empezar en el mundo de la tecnología.
+                </p>
+            </div>
+        </div>
+
+        <div class="comment_card">
+            <div class="header">
+                <a href="#">
+                    <img src="Recursos/img/ProfilePics/avatar_2.png" alt="">
+                </a>
+                <ul>
+                    <li>
+                        <h6><strong>Josling Aragon</strong></h6>
+                    </li>
+                    <li>
+                        <p>Heredia</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="description">
+                <p>
+                    Lo que más me gustó de UProgra fue la forma práctica de enseñar. 
+                    Cada lección incluye ejercicios y proyectos reales que ayudan a comprender mejor los conceptos. 
+                    Sin duda ha sido una de las mejores experiencias de aprendizaje que he tenido.
+                </p>
+            </div>
+        </div>
+    
+        <div class="comment_card">
+            <div class="header">
+                <a href="#">
+                    <img src="Recursos/img/ProfilePics/avatar_3.png" alt="">
+                </a>
+                <ul>
+                    <li>
+                        <h6><strong>Samantha Mendoza</strong></h6>
+                    </li>
+                    <li>
+                        <p>San Pedro</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="description">
+                <p>
+                    Los cursos están muy bien estructurados y el contenido se mantiene actualizado con las 
+                    tecnologías que se utilizan actualmente en la industria. Gracias a lo aprendido pude 
+                    mejorar mi perfil profesional y enfrentar nuevos retos con mayor seguridad.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+</main>
+
+
+    <!--FOOTER-->
+    <footer>
+        <div class="container">
+            <ul class="d-flex flex-row">
+                <li><a href="#">Texto 1</a></li>
+                <li><a href="#">Texto 2</a></li>
+                <li><a href="#">Texto 3</a></li>
+                <li><a href="#">Texto 4</a></li>
+            </ul>
+
+            <ul class="d-flex flex-row">
+                <li>
+                    <i class="fab fa-youtube"></i>
+                </li>
+                <li>
+                    <i class="fab fa-twitter"></i>
+                </li>
+                <li>
+                    <i class="fab fa-instagram"></i>
+                </li>
+                <li>
+                    <i class="fab fa-facebook"></i>
+                </li>
+            </ul>
+            <p>&copy; 2026 UProgra SA</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+</body>
+
+
+
+</html>
