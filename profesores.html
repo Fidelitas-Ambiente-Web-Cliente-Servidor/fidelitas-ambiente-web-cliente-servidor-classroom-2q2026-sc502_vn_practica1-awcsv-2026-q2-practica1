@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profesores</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/profesores.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand me-auto" href="index.html">
+                <img src="Recursos/img/logo.png" alt="Logo UProgra">
+            </a>
+
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="index.html">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="cursos.html">Cursos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active mx-lg-2" aria-current="page" href="profesores.html">Profesores</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <a href="#" class="login-button">Login</a>
+
+            <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO GLOBAL -->
+    <main>
+        <header class="encabezado">
+            <h1>Profesores</h1>
+            <p>Conoce a nuestros profesionales.</p>
+        </header>
+
+            <!-- Tarjetas generadas por JavaScript -->
+    <div class="container my-5">
+
+        <div class="row g-4" id="listaProfesores">
+
+        </div>
+
+    </div>
+
+
+    <!-- Modal Bootstrap -->
+    <div class="modal fade"
+        id="profesorModal"
+        tabindex="-1"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="modalNombre"></h5>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img
+                        id="modalFoto"
+                        class="img-fluid mb-3"
+                        alt="Profesor">
+
+                    <h4 id="modalEspecialidad"></h4>
+
+                    <p id="modalDescripcion"></p>
+
+                    <hr>
+
+                    <p>
+
+                        <strong>Correo:</strong>
+
+                        <span id="modalCorreo"></span>
+
+                    </p>
+
+                    <p>
+
+                        <strong>Cursos:</strong>
+
+                        <span id="modalCursos"></span>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <ul class="d-flex flex-row">
+                <li><a href="#">Texto 1</a></li>
+                <li><a href="#">Texto 2</a></li>
+                <li><a href="#">Texto 3</a></li>
+                <li><a href="#">Texto 4</a></li>
+            </ul>
+
+            <ul class="d-flex flex-row">
+                <li><i class="fab fa-youtube"></i></li>
+                <li><i class="fab fa-twitter"></i></li>
+                <li><i class="fab fa-instagram"></i></li>
+                <li><i class="fab fa-facebook"></i></li>
+            </ul>
+
+            <p>&copy; 2026 UProgra SA</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+    //javascript 
+    <script src="js/profesores.js"></script>
+</body>
+</html>
